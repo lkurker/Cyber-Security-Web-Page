@@ -1,0 +1,148 @@
+h1{
+
+    text-align: center;
+    background-color: #E66457;
+    color: white;
+    position: relative;
+    height: 50px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid black;
+
+}
+
+a{
+
+    text-decoration: none;
+    color: white;
+
+}
+
+nav{
+
+    background-color: #E66457;
+    position: fixed;
+    height: 30px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid black;
+    z-index: 2;
+
+}
+
+*{
+
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+body{
+
+    background-color: #57E6A2;
+
+}
+
+.wrapper{
+
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    height: 950px;
+    width: 90%;
+    background-color: aquamarine;
+    left: 5%;
+    top: 140px;
+    border-radius: 20px;
+    border: 2px solid black;
+
+}
+
+.content{
+
+    height: 420px;
+    width: 160px;
+    border-radius: 10px;
+    border: 2px solid black;
+    flex: 0 0 240px;    
+    margin: 10px;
+    background-color: beige;
+
+}
+
+p{
+
+    padding: 8px;
+
+}
+
+h2{
+
+    text-align: center;
+
+}
+
+ul{
+
+    list-style-position: inside;
+
+}
+
+.hacker img{
+
+    position: relative;
+    
+    height: 380px;
+    width: 380px;
+    left: 200px;
+    top: 80px;
+
+}
+
+.happy img{
+
+    position: relative;
+    background-image: url("computer_happy.jpg");
+    height: 380px;
+    width: 380px;
+    left: 800px;
+    top: -320px;
+    
+
+}
+
+footer{
+
+    background-color: #E66457;
+    position: fixed;
+    height: 30px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid black;
+    color: white;
+    top: 90vh;
+    z-index: 2;
+
+}
+
+@media screen and (max-width: 1600px){
+
+    .wrapper{
+
+        flex-direction: column;
+        flex-wrap: nowrap;
+        height: 3000px;
+
+    }
+
+    .content{
+
+        width: 90%;
+
+    }
+
+}
