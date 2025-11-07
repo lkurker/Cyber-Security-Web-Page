@@ -129,7 +129,7 @@ footer{
 
 }
 
-@media screen and (max-width: 1600px){
+@media screen and (max-width: 800px){
 
     .wrapper{
 
@@ -144,5 +144,6 @@ footer{
         width: 90%;
 
     }
+
 
 }
